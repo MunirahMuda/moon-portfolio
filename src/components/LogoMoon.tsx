@@ -1,19 +1,11 @@
-import React from 'react';
-import { Box, Typography } from '@mui/material'
+import { asset } from '../data';
 
-const fontSize = "2rem"
-const letterSx = { color: "white", fontFamily: "serif", fontSize: fontSize, fontWeight: "bold" };
-
-const LogoMoon: React.FC = () => {
-    const [moonHover, setMoonHover] = React.useState<boolean>(false)
+export default function LogoMoon({ onClick }: { onClick?: () => void }) {
     return (
-        <Box sx={{ display: "flex", gap: 1, alignItems: "center", "&:hover": {cursor:"pointer"} }} onMouseEnter={() => setMoonHover(true)} onMouseLeave={() => setMoonHover(false)} onClick={() => document.getElementById('about')?.scrollIntoView({ behavior: 'smooth' })}>
-            <Typography sx={letterSx}>m</Typography>
-            <Box component="img" src="moonPicV3.webp" sx={{ width: fontSize, height: fontSize, filter: moonHover ? 'drop-shadow(0 0 6px white)' : 'drop-shadow(0 0 0px white)', transition: 'filter 0.4s ease' }} />
-            <Typography sx={letterSx}>o</Typography>
-            <Typography sx={letterSx}>n</Typography>
-        </Box>
-    )
+        <a href="#top" className="logo" aria-label="moon — back to top" onClick={onClick}>
+            <span>m</span>
+            <img src={asset('moonPicV3.webp')} alt="" className="logo__moon" />
+            <span>on</span>
+        </a>
+    );
 }
-
-export default LogoMoon;
