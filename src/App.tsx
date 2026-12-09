@@ -1,31 +1,35 @@
-import './App.css'
-import AppBar from './components/Appbar';
-import StarField from './components/StarField';
-import About from './contents/About';
+import { MotionConfig } from 'motion/react';
+import Sky from './components/Sky';
+import Nav from './components/Nav';
+import MoonProgress from './components/MoonProgress';
+import Footer from './components/Footer';
+import Hero from './contents/Hero';
+import Intro from './contents/Intro';
 import Experience from './contents/Experience';
 import Projects from './contents/Projects';
 import Skills from './contents/Skills';
-import Contacts from './contents/Contact';
-import Footer from './components/Footer';
-import { Box } from '@mui/material';
+import Maybes from './contents/Maybes';
+import Contact from './contents/Contact';
 
 function App() {
-
-  return (
-    <Box sx={{ minHeight: "100vh", display: "flex", flexDirection: "column" }}>
-
-      <AppBar />
-      <Box sx={{width:"100%"}}>
-        <About />
-        <Experience />
-        <Projects />
-        <Skills />
-        <Contacts />
-      </Box>
-      <Footer />
-      <StarField />
-    </Box>
-  )
+    return (
+        // reducedMotion="user" turns transform animations off for people who ask their OS for less motion
+        <MotionConfig reducedMotion="user">
+            <Sky />
+            <Nav />
+            <main>
+                <Hero />
+                <Intro />
+                <Experience />
+                <Projects />
+                <Skills />
+                <Maybes />
+                <Contact />
+            </main>
+            <Footer />
+            <MoonProgress />
+        </MotionConfig>
+    );
 }
 
-export default App
+export default App;
