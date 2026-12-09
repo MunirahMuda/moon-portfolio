@@ -35,8 +35,7 @@ moon-portfolio/
 │   └── ARCHITECTURE.md      ← this file
 ├── public/                  ← served as-is, referenced through asset()
 │   ├── profile.webp         ← hero portrait
-│   ├── moonPicV3.webp       ← moon used in the logo, favicon and contact section
-│   └── moonPic.webp         ← previous portrait (unused, kept as a backup)
+│   └── moonPicV3.webp       ← moon used in the logo, favicon and contact section
 ├── src/
 │   ├── main.tsx             ← React entry point
 │   ├── App.tsx              ← page assembly: the order of sections
@@ -64,6 +63,7 @@ moon-portfolio/
 ├── supabase/maybes.sql      ← database setup for the maybes guestbook
 ├── .env.example             ← Supabase env vars template (copy to .env.local)
 ├── deploy.mjs               ← manual push of dist/ to the gh-pages branch
+├── README.md                ← short overview and how to run it
 └── package.json
 ```
 
@@ -342,13 +342,3 @@ The anon key is designed to be public. The database rules are what protect the d
 - Site-wide cap (60 per 10 minutes) and blocked words: the `maybes_guard` trigger in `supabase/maybes.sql`. Run the script again after editing.
 - Notes shown at once (30): `MAX_SHOWN` in `src/lib/maybes.ts`.
 
----
-
-## 11. Leftovers worth cleaning up
-
-These files came from the original Vite template or the earlier version of the site, and nothing uses them now:
-
-- `src/assets/hero.png`, `src/assets/react.svg`, `src/assets/vite.svg`
-- `public/favicon.svg`, `public/icons.svg`
-- `public/moonPic.webp` (previous portrait)
-- `README.md` (still the default Vite template text)
