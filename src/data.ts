@@ -224,7 +224,7 @@ export const maybesCopy = {
 /** Always shown first, as the moon in the maybes sky. */
 export const pinnedMaybe = {
     id: 'moon',
-    message: 'Maybe one day I am destined to marry a CEO of Megah Holdings.',
+    message: 'Maybe one day I will experience the life I want.',
     name: 'Moon, with love',
     created_at: '2026-12-09T00:00:00Z',
 };
