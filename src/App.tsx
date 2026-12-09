@@ -8,6 +8,7 @@ import Intro from './contents/Intro';
 import Experience from './contents/Experience';
 import Projects from './contents/Projects';
 import Skills from './contents/Skills';
+import Maybes from './contents/Maybes';
 import Contact from './contents/Contact';
 
 function App() {
@@ -22,6 +23,7 @@ function App() {
                 <Experience />
                 <Projects />
                 <Skills />
+                <Maybes />
                 <Contact />
             </main>
             <Footer />

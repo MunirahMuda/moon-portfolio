@@ -7,6 +7,7 @@ export const navItems = [
     { label: 'Experience', id: 'experience' },
     { label: 'Projects', id: 'projects' },
     { label: 'Skills', id: 'skills' },
+    { label: 'Maybes', id: 'maybes' },
     { label: 'Contact', id: 'contact' },
 ];
 
@@ -149,9 +150,10 @@ export const projects: Project[] = [
         title: 'Moon Portfolio',
         type: 'Personal · Website',
         description:
-            "This site. A night sky that changes as you scroll, a canvas starfield with parallax, an orbital photo frame, scroll-linked text and a procedurally lit skyline — built with no UI component library.",
-        stack: ['React.js', 'TypeScript', 'Motion', 'Vite', 'Vercel'],
+            "This site. A night sky that deepens as you scroll, with parallax stars, stacking project cards and scroll-reactive marquees. Visitors can leave their 'maybes' as stars in a constellation, stored in Supabase behind row-level security, spam filters and rate limits. Built with no UI component library.",
+        stack: ['React.js', 'TypeScript', 'Motion', 'Supabase', 'Vite', 'Vercel'],
         links: [
+            { label: 'Live site', href: 'https://moonportfolio-one.vercel.app' },
             { label: 'GitHub', href: 'https://github.com/MunirahMuda/moon-portfolio' },
         ],
     },
@@ -200,6 +202,32 @@ export const skillCategories = [
 export const marqueeSkills = [
     'React.js', 'TypeScript', 'MUI', 'Vue.js', 'Figma', 'Node.js', 'MongoDB', 'Docker', 'nginx', 'React Native', 'Accessibility', 'CI/CD',
 ];
+
+// The Moon speaks like a tavern keeper greeting a weary traveller.
+export const maybesCopy = {
+    title: 'Will you entertain a lonely Moon?',
+    lede: [
+        'Every creature turns to the Moon to share its secrets.',
+        "I'm not interested in your deepest confessions. Only your maybes. Your what-ifs.",
+        'Tell me, stranger: what are the possibilities that keep plaguing your mind?',
+    ],
+    messageLabel: 'Tell me, stranger, what has been bothering you lately?',
+    messagePlaceholder: 'Maybe one day…',
+    nameLabel: 'Does the stranger want to share their name?',
+    namePlaceholder: 'A stranger',
+    /** On the send button during the one-minute wait, followed by the countdown. */
+    resting: 'Oh, friend! A note for me? How delightful. Let me read it…',
+    /** Shown in place of a name when someone doesn't sign. */
+    unsigned: 'A stranger',
+};
+
+/** Always shown first, as the moon in the maybes sky. */
+export const pinnedMaybe = {
+    id: 'moon',
+    message: 'Maybe one day I am destined to marry a CEO of Megah Holdings.',
+    name: 'Moon, with love',
+    created_at: '2026-12-09T00:00:00Z',
+};
 
 export const contacts = [
     { label: 'Email', value: 'munirahmuda22@gmail.com', href: 'mailto:munirahmuda22@gmail.com' },

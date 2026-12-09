@@ -21,7 +21,7 @@ export default function Contact() {
                 </motion.div>
             </div>
 
-            <SectionHeading index={4} eyebrow="Contact" title="Let's talk" phase={0.5} />
+            <SectionHeading index={5} eyebrow="Contact" title="Let's talk" phase={0.5} />
 
             <motion.p
                 className="contact__lede"
